@@ -77,6 +77,15 @@ const Experiences = () => {
                                         {item.description}
                                     </p>
                                 )}
+                                {item.highlights && item.highlights.length > 0 && (
+                                    <ul className="mt-3.5 space-y-2 max-w-[700px] text-muted-foreground list-disc list-inside text-base leading-relaxed">
+                                        {item.highlights.map((h, i) => (
+                                            <li key={i} className="pl-1">
+                                                <span>{h}</span>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                )}
                             </div>
                             <p className="text-lg text-muted-foreground whitespace-nowrap md:text-right md:pt-1">
                                 {item.duration}

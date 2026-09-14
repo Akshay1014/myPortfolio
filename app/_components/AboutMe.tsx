@@ -6,6 +6,8 @@ import React from 'react';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
+import { MY_EDUCATION, MY_CERTIFICATIONS, LANGUAGES_SPOKEN } from '@/lib/data';
+
 const AboutMe = () => {
     const container = React.useRef<HTMLDivElement>(null);
 
@@ -71,7 +73,7 @@ const AboutMe = () => {
                         </p>
                     </div>
                     <div className="md:col-span-7">
-                        <div className="text-lg text-muted-foreground max-w-[450px]">
+                        <div className="text-lg text-muted-foreground max-w-[500px]">
                             <p className="slide-up-and-fade">
                                 I&apos;m a frontend web developer dedicated to
                                 turning ideas into creative solutions. I
@@ -86,6 +88,29 @@ const AboutMe = () => {
                                 I strive to deliver experiences that not only
                                 engage users but also drive tangible results.
                             </p>
+
+                            <div className="mt-8 pt-6 border-t border-border/40 space-y-4 slide-up-and-fade">
+                                <div>
+                                    <h4 className="text-foreground font-semibold text-lg">Education</h4>
+                                    <p className="text-base text-muted-foreground">
+                                        {MY_EDUCATION[0].degree} • {MY_EDUCATION[0].institution} ({MY_EDUCATION[0].year})
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <h4 className="text-foreground font-semibold text-lg">Certifications</h4>
+                                    <p className="text-base text-muted-foreground">
+                                        {MY_CERTIFICATIONS[0].title} ({MY_CERTIFICATIONS[0].date})
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <h4 className="text-foreground font-semibold text-lg">Languages</h4>
+                                    <p className="text-base text-muted-foreground">
+                                        {LANGUAGES_SPOKEN.map((l) => `${l.name} (${l.level})`).join(' • ')}
+                                    </p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
