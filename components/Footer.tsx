@@ -12,6 +12,17 @@ const Footer = () => {
                     {GENERAL_INFO.email}
                 </a>
             </div>
+            <p className="text-xs text-center mt-6 text-gray-500">
+                Design adapted from{' '}
+                <a
+                    href="https://tajmirul.site"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-gray-300 transition-colors"
+                >
+                    Tajmirul Islam&apos;s portfolio
+                </a>
+            </p>
         </footer>
     );
 };

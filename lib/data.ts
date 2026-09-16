@@ -132,7 +132,7 @@ export const PROJECTS: IProject[] = [
     {
         title: 'Task Management App (Persistent Storage)',
         slug: 'todo-app',
-        liveUrl: 'https://todo-app-demo.vercel.app',
+        liveUrl: 'https://todo-app-six-phi-40.vercel.app/',
         sourceCode: 'https://github.com/Akshay1014/todo-app',
         year: 2026,
         description: `
